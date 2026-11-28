@@ -9,7 +9,7 @@ Cette enquete tente d'apporter le concret derrière une cause recherchée.
 ## Les fichiers
  - *enquete_protéines.pdf* : le plus important
  - *enquete_jours clées_.pdf* : intéressant
- - ghr : un projet concernant la procéptivité, que je compare avec l'infertilité. Je considère la testostérone par des relevés météorologiques (via enquete_protéines.pdf).
+ - ghr : un projet concernant la procéptivité, que je compare avec l'infertilité. Je considère la testostérone par des relevés météorologiques (regarder enquete_protéines.pdf).
  - Autre repos CJS : le programme des malformations congénitales, comparant les indicateurs de polluant (boundary layer height) via les db mexicaine et la météo européenne ERA5 (coopernicus EU).
 
 
