@@ -17,7 +17,7 @@ Cette enquete tente d'apporter le concret derrière une cause recherchée.
 ## Crématoriums
 Ni favorable, ni défavorable, j'esquisse une réalité : mettre un filtre est frugale, peu d'entretien, peu d'investissement.
 
-## Discussions publqiues, via issues
-Via un compte github, vous pouvez discuter.
+## Discussions publiques, via issues
+Via un compte github (microsoft), vous pouvez discuter ici.
 
 NB : quelques passages en jaune, concerne des parties que je n'ai pas eu le temps de rédigé/reformulé par flemme.
