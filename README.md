@@ -20,4 +20,4 @@ Ni favorable, ni défavorable, j'esquisse une réalité : mettre un filtre est f
 ## Discussions publiques, via issues
 Via un compte github (microsoft), vous pouvez discuter ici.
 
-NB : dans les enquetes quelques passages surlignées en jaune, concerne des parties que je n'ai pas eu le temps de rédiger/a reformuler mais flemme.
+NB : dans les enquetes quelques passages surlignées en jaune, concernent des parties que je n'ai pas eu le temps de rédiger/a reformuler mais flemme.
